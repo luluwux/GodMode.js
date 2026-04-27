@@ -2,7 +2,7 @@
 
 A collection of "unethical" JavaScript snippets designed to make browser games realize they never stood a chance. Why bother with skill when you have DOM manipulation?
 
-> "Winning is great, but winning without trying is efficiency." — *Archey Systems*
+> "Winning is great, but winning without trying is efficiency." — *Lulushu*
 
 ---
 
